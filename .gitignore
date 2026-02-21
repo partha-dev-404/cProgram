@@ -1,0 +1,30 @@
+# Executables
+*.exe
+*.out
+*.app
+
+# Object files
+*.o
+*.obj
+
+# Precompiled headers
+*.pch
+
+# Libraries
+*.lib
+*.dll
+*.a
+*.so
+
+# Build directories
+build/
+bin/
+
+# Debug files
+*.pdb
+*.ilk
+*.suo
+
+# IDE/Editor specific
+.vs/
+vc140.pdb
